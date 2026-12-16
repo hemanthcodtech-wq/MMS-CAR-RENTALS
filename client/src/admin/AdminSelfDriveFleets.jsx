@@ -40,7 +40,8 @@ export default function AdminSelfDriveFleets() {
     setSavingId(car.id);
     const current = rates[car.id] || { hourly: '', daily: '' };
     try {
-      const res = await fetch(`/api/content/fleets/${car.id}`, {
+      const apiBase = import.meta.env.PROD ? 'https://mms-car-rentals-3cor.vercel.app/api' : '/api';
+      const res = await fetch(`${apiBase}/content/fleets/${car.id}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

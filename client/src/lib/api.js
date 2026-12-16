@@ -1,4 +1,6 @@
-const API_BASE = import.meta.env.VITE_API_URL || '';
+const API_BASE =
+  import.meta.env.VITE_API_URL ||
+  (import.meta.env.PROD ? 'https://mms-car-rentals-3cor.vercel.app' : '');
 
 export async function apiRequest(path, options = {}) {
   const url = `${API_BASE}${path}`;

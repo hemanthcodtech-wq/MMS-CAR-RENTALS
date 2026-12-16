@@ -7,7 +7,9 @@ import { samplePayments } from '../services/easebuzzService';
 
 const DataContext = createContext();
 
-const API_BASE = import.meta.env?.VITE_BACKEND_URL || '/api';
+const API_BASE =
+  import.meta.env?.VITE_BACKEND_URL ||
+  (import.meta.env.PROD ? 'https://mms-car-rentals-3cor.vercel.app/api' : '/api');
 
 export function DataProvider({ children }) {
   const [fleets, setFleets] = useState(defaultFleet);
