@@ -110,21 +110,21 @@ export default function SelfDriveDetailPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 text-sm text-[#64748B]">
                 <div>
                   <h3 className="font-semibold text-[#06283D] flex items-center gap-1.5 mb-1">
-                    <Fuel className="h-4 w-4 text-[#C9A45C]" /> Fuel Policy
+                    <Fuel className="h-4 w-4 text-[#C9A45C]" /> Fuel, FASTag &amp; Km Limit
                   </h3>
-                  <p>Return the vehicle with the same fuel level as provided at handover.</p>
+                  <p>300 km/day limit (Extra km: ₹7–₹10/km). Fuel &amp; FASTag charges borne by customer.</p>
                 </div>
                 <div>
                   <h3 className="font-semibold text-[#06283D] flex items-center gap-1.5 mb-1">
-                    <FileCheck2 className="h-4 w-4 text-[#C9A45C]" /> Driver Eligibility
+                    <FileCheck2 className="h-4 w-4 text-[#C9A45C]" /> Required Documents (Originals)
                   </h3>
-                  <p>Valid Indian Driving Licence &amp; Government ID verified at handover.</p>
+                  <p>Aadhar Card, Driving License, Employee ID &amp; Local Address Proof (Rental Agreement / Gas Bill).</p>
                 </div>
                 <div>
                   <h3 className="font-semibold text-[#06283D] flex items-center gap-1.5 mb-1">
-                    <ShieldCheck className="h-4 w-4 text-[#C9A45C]" /> Insurance &amp; Deposit
+                    <ShieldCheck className="h-4 w-4 text-[#C9A45C]" /> Security Deposit &amp; Advance
                   </h3>
-                  <p>Security deposit &amp; insurance terms are confirmed at booking approval.</p>
+                  <p>₹15,000–₹50,000 refundable deposit (two-wheeler owners may qualify for waiver). Advance fee: ₹1,000.</p>
                 </div>
                 <div>
                   <h3 className="font-semibold text-[#06283D] flex items-center gap-1.5 mb-1">

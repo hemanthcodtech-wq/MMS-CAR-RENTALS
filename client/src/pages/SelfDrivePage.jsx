@@ -10,10 +10,11 @@ import { useDynamicContent } from '../hooks/useDynamicContent';
 import CardSkeleton from '../components/CardSkeleton';
 
 const requiredDocs = [
-  'Valid Indian Driving Licence (original presented at handover)',
-  'Government-issued Identity Proof (Aadhaar / Passport)',
-  'Minimum driver age & driving experience as per company policy',
-  'Refundable security deposit, if applicable (confirmed at booking)',
+  'Aadhar Card (Original at Pickup)',
+  'Driving License (Original at Pickup)',
+  'Employee ID',
+  'Local Address Proof (Rental Agreement / Gas Bill – Last Month)',
+  'Refundable Security Deposit: ₹15,000 – ₹50,000 (Two-wheeler owners: deposit may be waived)',
 ];
 
 export default function SelfDrivePage() {
@@ -291,7 +292,10 @@ export default function SelfDrivePage() {
                 </h2>
               </div>
               <p className="text-sm leading-relaxed text-[#64748B]">
-                Review our complete self-drive terms covering driver eligibility, fuel policy, kilometre limits, late return charges, insurance coverage, traffic fines, and permitted travel areas.
+                • <strong>5-Seater:</strong> ₹3,000 – ₹5,000 / day (24 hrs) • <strong>7-Seater:</strong> ₹3,500 – ₹6,000 / day (24 hrs)
+                <br />• <strong>Kilometre Limit:</strong> 300 km / day (Extra km: ₹7 – ₹10 / km)
+                <br />• <strong>Advance Booking Fee:</strong> ₹1,000 • Full payment &amp; deposit cleared at pickup.
+                <br />• <strong>Fuel &amp; FASTag:</strong> Borne by customer. Documents &amp; deposit returned on vehicle return.
               </p>
             </div>
             <div className="mt-6 flex flex-wrap gap-3">

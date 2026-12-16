@@ -10,7 +10,7 @@ export const siteConfig = {
     phoneDisplay: '+91 98866 66117',
     phoneHref: 'tel:+919886666117',
     whatsappNumber: '919886666117',
-    email: 'enquiry@mmscartravels.com',
+    email: 'mmscarrental17@gmail.com',
     address: 'Manyata Tech Park, Near CNG Bunk, HBR Layout, Bangalore - 560032',
     hours: '24/7 Booking & Travel Support',
     mapEmbedUrl:
