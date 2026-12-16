@@ -1,0 +1,48 @@
+export const tourPackages = [
+  {
+    slug: 'custom-family-holiday',
+    name: 'Custom Family Holiday',
+    duration: 'Customizable (2–6 Days)',
+    placesCovered: 'Tailored to your chosen hill, beach, or heritage destinations',
+    image: 'https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80',
+    itinerary: [
+      { day: 'Day 1', title: 'Pickup & Scenic Drive', desc: 'Doorstep pickup and comfortable highway journey to your destination.' },
+      { day: 'Day 2', title: 'Local Sightseeing', desc: 'Full-day private sightseeing at your own pace with flexible stops.' },
+      { day: 'Day 3', title: 'Return Journey', desc: 'Relaxed return drive with doorstep drop-off.' },
+    ],
+    vehicleOptions: ['Toyota Innova Crysta', 'Toyota Innova Hycross', 'Kia Carens', 'Maruti Suzuki Ertiga'],
+    inclusions: ['Dedicated air-conditioned vehicle', 'Experienced chauffeur', 'Flexible sightseeing stops'],
+    exclusions: ['Toll, parking & state permit charges (unless confirmed)', 'Accommodation & meals', 'Monument entry tickets'],
+    priceNote: 'Custom quote provided upon enquiry',
+  },
+  {
+    slug: 'custom-pilgrimage-yatra',
+    name: 'Custom Pilgrimage Yatra',
+    duration: 'Customizable (1–5 Days)',
+    placesCovered: 'Tailored to your preferred temples and spiritual destinations',
+    image: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1200&q=80',
+    itinerary: [
+      { day: 'Day 1', title: 'Departure & First Darshan', desc: 'Early morning pickup and peaceful drive to the first sacred destination.' },
+      { day: 'Day 2', title: 'Temple Circuit', desc: 'Guided road travel between temples with comfortable rest breaks.' },
+    ],
+    vehicleOptions: ['Maruti Suzuki Ertiga', 'Toyota Innova Crysta', 'Tempo Traveller'],
+    inclusions: ['Dedicated air-conditioned vehicle', 'Respectful, experienced driver', 'Senior-friendly pacing'],
+    exclusions: ['Toll & parking charges (unless confirmed)', 'Darshan tickets & accommodation'],
+    priceNote: 'Custom quote provided upon enquiry',
+  },
+  {
+    slug: 'weekend-retreat-package',
+    name: 'Weekend Retreat',
+    duration: '2 Days / 1 Night',
+    placesCovered: 'Nearby hill stations, resorts, or coastal getaways',
+    image: 'https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80',
+    itinerary: [
+      { day: 'Day 1', title: 'Morning Departure & Arrival', desc: 'Pickup from your home and scenic drive to your weekend retreat.' },
+      { day: 'Day 2', title: 'Sightseeing & Return', desc: 'Morning exploration followed by a comfortable evening return.' },
+    ],
+    vehicleOptions: ['Maruti Suzuki Dzire', 'Toyota Etios', 'Kia Carens', 'Toyota Innova Crysta'],
+    inclusions: ['Private vehicle for 2 days', 'Doorstep pickup and drop-off'],
+    exclusions: ['Toll & parking charges (unless confirmed)', 'Hotel stay & meals'],
+    priceNote: 'Custom quote provided upon enquiry',
+  },
+];
