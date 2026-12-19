@@ -111,7 +111,7 @@ const legalDocs = {
     title: 'Cancellation & Refund Policy',
     lastUpdated: 'December 2026',
     intro:
-      'MMS CAR TRAVELS maintains a transparent Cancellation & Refund Policy in compliance with consumer protection standards and Razorpay merchant guidelines. Please review the terms below before confirming your booking.',
+      'MMS CAR RENTALS maintains a transparent Cancellation & Refund Policy in compliance with consumer protection standards and Razorpay merchant guidelines. Please review the terms below before confirming your booking.',
     sections: [
       {
         heading: '1. How to Cancel or Reschedule',
@@ -137,7 +137,7 @@ const legalDocs = {
         ],
       },
       {
-        heading: '4. Cancellations by MMS CAR TRAVELS',
+        heading: '4. Cancellations by MMS CAR RENTALS',
         items: [
           'In the rare event that we must cancel a confirmed booking due to unforeseen vehicle breakdown or force majeure, we will either arrange an equivalent alternative vehicle or provide a 100% refund of any advance payment received.',
         ],
@@ -148,7 +148,7 @@ const legalDocs = {
     title: 'Self-Drive Rental Policy',
     lastUpdated: 'December 2026',
     intro:
-      'These Self-Drive Rental Terms apply to all self-drive vehicle bookings with MMS CAR TRAVELS. Final rates, kilometre limits, and security deposit terms are confirmed at the time of booking approval.',
+      'These Self-Drive Rental Terms apply to all self-drive vehicle bookings with MMS CAR RENTALS. Final rates, kilometre limits, and security deposit terms are confirmed at the time of booking approval.',
     sections: [
       {
         heading: '1. Driver Eligibility & Required Documentation',
@@ -177,7 +177,7 @@ const legalDocs = {
         heading: '4. Traffic Fines, Accidents & Prohibited Usage',
         items: [
           'All traffic fines, challans, tolls, and parking charges incurred during the rental period are the responsibility of the renter.',
-          'In case of any accident or breakdown, the renter must notify MMS CAR TRAVELS immediately and follow official reporting procedures.',
+          'In case of any accident or breakdown, the renter must notify MMS CAR RENTALS immediately and follow official reporting procedures.',
           'Prohibited usage includes racing, commercial sub-leasing, carrying illegal goods, driving under the influence, or travelling outside permitted areas without prior approval.',
         ],
       },

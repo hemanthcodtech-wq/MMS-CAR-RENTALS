@@ -128,7 +128,7 @@ export default function Header() {
           <div className="flex h-16 w-16 sm:h-20 sm:w-20 items-center justify-center rounded-full border-2 border-[#C9A45C] bg-gradient-to-br from-[#FFF9EE] via-[#FFF9EE] to-[#F3E5C8] p-1 shadow-[0_2px_12px_rgba(201,164,92,0.35)] transition-transform duration-300 group-hover:scale-105">
             <img
               src={logo}
-              alt="MMS CAR TRAVELS"
+              alt="MMS CAR RENTALS"
               className="h-full w-full rounded-full object-contain"
             />
           </div>
@@ -138,7 +138,7 @@ export default function Header() {
                 isTransparent ? 'text-[#FFF9EE]' : 'text-[#06283D]'
               }`}
             >
-              MMS CAR TRAVELS
+              MMS CAR RENTALS
             </span>
             <span className="text-[9px] sm:text-[10px] tracking-[0.14em] uppercase text-[#C9A45C] whitespace-nowrap">
               Your Journey. Your Choice.

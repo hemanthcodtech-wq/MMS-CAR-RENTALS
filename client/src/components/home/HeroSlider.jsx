@@ -12,7 +12,7 @@ const slides = [
     badge: 'Self-Drive & Chauffeur-Driven',
     heading: ['Your Journey.', 'Your Choice.'],
     description:
-      'Experience the freedom of self-drive car rentals or enjoy comfortable chauffeur-driven travel with MMS CAR TRAVELS.',
+      'Experience the freedom of self-drive car rentals or enjoy comfortable chauffeur-driven travel with MMS CAR RENTALS.',
     primaryBtn: { label: 'Explore Self-Drive Cars', to: '/self-drive' },
     secondaryBtn: { label: 'Book a Car with Driver', to: '/booking' },
     image: 'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1920&q=80',

@@ -19,7 +19,7 @@ export default function HomePage() {
     <>
       <SEOHead
         title="Your Journey. Your Choice."
-        description="MMS CAR TRAVELS offers self-drive car rentals and chauffeur-driven travel across Bangalore. Drive yourself or ride in comfort."
+        description="MMS CAR RENTALS offers self-drive car rentals and chauffeur-driven travel across Bangalore. Drive yourself or ride in comfort."
       />
       <HeroSlider />
       <QuickBookingWidget />

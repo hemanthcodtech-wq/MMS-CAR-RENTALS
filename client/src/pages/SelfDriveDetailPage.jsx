@@ -47,7 +47,7 @@ export default function SelfDriveDetailPage() {
     <>
       <SEOHead
         title={`${car.name} — Self-Drive`}
-        description={`Rent ${car.name} for self-drive with MMS CAR TRAVELS. View per-hour and per-day rates, specifications, and rental terms.`}
+        description={`Rent ${car.name} for self-drive with MMS CAR RENTALS. View per-hour and per-day rates, specifications, and rental terms.`}
       />
 
       {/* Hero */}

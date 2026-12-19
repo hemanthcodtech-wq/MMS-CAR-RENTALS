@@ -26,7 +26,7 @@ export default function Footer() {
                 />
               </div>
               <div>
-                <h3 className="font-serif text-xl tracking-wider text-[#FFF9EE]">MMS CAR TRAVELS</h3>
+                <h3 className="font-serif text-xl tracking-wider text-[#FFF9EE]">MMS CAR RENTALS</h3>
                 <p className="text-[11px] uppercase tracking-widest text-[#C9A45C]">
                   {siteConfig.tagline}
                 </p>
@@ -137,7 +137,7 @@ export default function Footer() {
 
         {/* Bottom Legal Bar */}
         <div className="mt-12 border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#FFF9EE]/60">
-          <p>&copy; {year} MMS CAR TRAVELS. All rights reserved.</p>
+          <p>&copy; {year} MMS CAR RENTALS. All rights reserved.</p>
           <div className="flex flex-wrap items-center gap-5">
             <Link to="/legal/self-drive-policy" className="hover:text-[#C9A45C] transition-colors">
               Self-Drive Policy
@@ -157,7 +157,7 @@ export default function Footer() {
         {/* Oversized Wordmark */}
         <div className="mt-10 select-none text-center overflow-hidden">
           <span className="font-serif text-[clamp(1.75rem,7vw,6.25rem)] font-bold tracking-[0.14em] text-[#C9A45C]/25 whitespace-nowrap">
-            MMS CAR TRAVELS
+            MMS CAR RENTALS
           </span>
         </div>
       </div>

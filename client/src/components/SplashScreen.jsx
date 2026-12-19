@@ -70,7 +70,7 @@ export default function SplashScreen({ onComplete }) {
             transition={{ delay: 0.7, duration: 0.45 }}
             className="font-serif text-2xl sm:text-4xl tracking-[0.22em] text-[#FFF9EE] text-center"
           >
-            MMS CAR TRAVELS
+            MMS CAR RENTALS
           </motion.h1>
 
           {/* Tagline */}

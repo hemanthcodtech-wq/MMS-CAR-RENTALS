@@ -62,7 +62,7 @@ export default function SelfDrivePage() {
     <>
       <SEOHead
         title="Self-Drive Car Rentals"
-        description="Choose your preferred self-drive car, plan your own route, and travel on your terms with MMS CAR TRAVELS."
+        description="Choose your preferred self-drive car, plan your own route, and travel on your terms with MMS CAR RENTALS."
       />
 
       {/* Cinematic Hero */}

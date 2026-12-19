@@ -28,7 +28,7 @@ export const fleetVehicles = [
     description:
       'A refined compact sedan suited for city self-drive, airport transfers, and outstation journeys for small families or solo travellers.',
     suitableTrips: ['Self-Drive City & Weekend', 'Local Car Rentals', 'Airport Transfers'],
-    terms: 'Pricing, security deposit, and kilometre allowance are confirmed by the MMS CAR TRAVELS team upon enquiry.',
+    terms: 'Pricing, security deposit, and kilometre allowance are confirmed by the MMS CAR RENTALS team upon enquiry.',
   },
   {
     slug: 'toyota-etios',
@@ -49,7 +49,7 @@ export const fleetVehicles = [
     description:
       'Known for its generous cabin space and reliable highway manners, the Toyota Etios is a practical choice for chauffeur-driven airport pickups and intercity travel.',
     suitableTrips: ['Airport Transfers', 'Outstation Trips', 'Corporate Travel'],
-    terms: 'Available upon booking confirmation. Pricing and availability are confirmed by the MMS CAR TRAVELS team.',
+    terms: 'Available upon booking confirmation. Pricing and availability are confirmed by the MMS CAR RENTALS team.',
   },
   {
     slug: 'maruti-suzuki-ertiga',
@@ -70,7 +70,7 @@ export const fleetVehicles = [
     description:
       'A versatile 7-seater MPV ideal for self-drive family outings, pilgrimage tours, and group airport transfers.',
     suitableTrips: ['Self-Drive Family Trips', 'Pilgrimage Tours', 'Outstation Trips'],
-    terms: 'Pricing, security deposit, and kilometre allowance are confirmed by the MMS CAR TRAVELS team upon enquiry.',
+    terms: 'Pricing, security deposit, and kilometre allowance are confirmed by the MMS CAR RENTALS team upon enquiry.',
   },
   {
     slug: 'toyota-innova-crysta',
@@ -91,7 +91,7 @@ export const fleetVehicles = [
     description:
       'The benchmark for long-distance road comfort. Ideal for self-drive family holidays, executive travel, and multi-day outstation tours.',
     suitableTrips: ['Self-Drive Outstation', 'Holiday Packages', 'Corporate & VIP Travel'],
-    terms: 'Pricing, security deposit, and kilometre allowance are confirmed by the MMS CAR TRAVELS team upon enquiry.',
+    terms: 'Pricing, security deposit, and kilometre allowance are confirmed by the MMS CAR RENTALS team upon enquiry.',
   },
   {
     slug: 'toyota-innova-hycross',
@@ -112,7 +112,7 @@ export const fleetVehicles = [
     description:
       'Modern SUV-inspired MPV offering whisper-quiet automatic cruising and premium comfort for discerning families and corporate guests.',
     suitableTrips: ['Self-Drive Executive', 'Holiday Tour Packages', 'Outstation Trips'],
-    terms: 'Pricing, security deposit, and kilometre allowance are confirmed by the MMS CAR TRAVELS team upon enquiry.',
+    terms: 'Pricing, security deposit, and kilometre allowance are confirmed by the MMS CAR RENTALS team upon enquiry.',
   },
   {
     slug: 'kia-carens',
@@ -133,7 +133,7 @@ export const fleetVehicles = [
     description:
       'A stylish and spacious family mover designed for comfortable self-drive weekend getaways and city-to-city journeys.',
     suitableTrips: ['Self-Drive Family Trips', 'Weekend Getaways', 'Airport Transfers'],
-    terms: 'Pricing, security deposit, and kilometre allowance are confirmed by the MMS CAR TRAVELS team upon enquiry.',
+    terms: 'Pricing, security deposit, and kilometre allowance are confirmed by the MMS CAR RENTALS team upon enquiry.',
   },
   {
     slug: 'tempo-traveller',
@@ -154,6 +154,6 @@ export const fleetVehicles = [
     description:
       'Spacious chauffeur-driven group transportation built for extended family pilgrimages, corporate offsites, and group holiday tours.',
     suitableTrips: ['Group Tours', 'Pilgrimage Circuits', 'Corporate Offsites'],
-    terms: 'Available upon booking confirmation. Pricing and availability are confirmed by the MMS CAR TRAVELS team.',
+    terms: 'Available upon booking confirmation. Pricing and availability are confirmed by the MMS CAR RENTALS team.',
   },
 ];

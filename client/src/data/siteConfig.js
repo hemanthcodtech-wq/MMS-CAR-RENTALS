@@ -1,5 +1,5 @@
 export const siteConfig = {
-  companyName: 'MMS CAR TRAVELS',
+  companyName: 'MMS CAR RENTALS',
   shortName: 'MMS',
   founder: 'Mahaboob Basha',
   experience: '12+ Years',
