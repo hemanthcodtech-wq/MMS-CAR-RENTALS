@@ -7,9 +7,9 @@ export const siteConfig = {
   tagline: 'Your Journey. Your Choice.',
   supportingTagline: 'Drive Yourself or Ride in Comfort.',
   contact: {
-    phoneDisplay: '+91 98866 66117',
-    phoneHref: 'tel:+919886666117',
-    whatsappNumber: '919886666117',
+    phoneDisplay: '+91 98450 87799',
+    phoneHref: 'tel:+919845087799',
+    whatsappNumber: '919845087799',
     email: 'mmscarrental17@gmail.com',
     address: 'Manyata Tech Park, Near CNG Bunk, HBR Layout, Bangalore - 560032',
     hours: '24/7 Booking & Travel Support',
